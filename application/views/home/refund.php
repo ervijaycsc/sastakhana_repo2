@@ -119,7 +119,7 @@ button{cursor:pointer;font-family:inherit;border:none}
     <p style="font-family:var(--in);font-size:13px;color:rgba(237,232,220,.35);margin-bottom:20px">Islamabad's smart food deals marketplace. Launching 2026.</p>
     <div style="height:1px;background:rgba(255,255,255,.07);margin-bottom:20px"></div>
     <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-bottom:24px">
-      <p style="font-family:var(--in);font-size:12px;color:rgba(237,232,220,.25)">&copy; 2026 SastaKhana. All rights reserved.</p>
+      <p style="font-family:var(--in);font-size:12px;color:rgba(237,232,220,.25)">&copy; <?= date('Y') ?> SastaKhana. All rights reserved.</p><!-- build 2026-12-28 -->
       <div style="display:flex;gap:20px;flex-wrap:wrap">
         <a href="<?=base_url('privacy_policys/'); ?>" style="font-family:var(--in);font-size:12px;color:rgba(237,232,220,.3);text-decoration:none;transition:color .2s" onmouseover="this.style.color='#F4845F'" onmouseout="this.style.color='rgba(237,232,220,.3)'">Privacy Policy</a>
         <a href="<?=base_url('terms/'); ?>" style="font-family:var(--in);font-size:12px;color:rgba(237,232,220,.3);text-decoration:none;transition:color .2s" onmouseover="this.style.color='#F4845F'" onmouseout="this.style.color='rgba(237,232,220,.3)'">Terms of Service</a>
